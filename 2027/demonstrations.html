@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv='cache-control' content='no-cache'>
+        <meta http-equiv='expires' content='0'>
+        <meta http-equiv='pragma' content='no-cache'>
+        <title>SISAP 2027 - Demonstrations</title>
+        <link rel="icon" href="/2027/favicon.ico">
+        <link rel="stylesheet" href="/2027/css/main.css">
+        <link rel="canonical" href="https://www.sisap.org/2027/demonstrations.html">
+    </head>
+
+    <body>
+        <div id="page">
+            <header>
+                <img style="width:100%" src="/2027/images/Odense.jpg" alt="Odense" id="topbg" />
+                <a href="/" id="headerlogo">
+                    <img src="/2027/images/sisap.png" alt="SISAP" /><br>
+                    <big>SISAP 2027</big><br>October 2027<br>Odense, Denmark
+                </a>
+            </header>
+
+            <main id="main">
+                <h1>Call for Demonstration Submissions</h1>
+                <p>The organizers of SISAP 2027 cordially invite authors to submit novel and compelling demonstrations on any of our <a href="./topics-of-interest.html"> topic of interest </a>. As we are seeking to maximize the on-site impact and experience for our attendees the demonstration submissions will be evaluated not only on novelty and academic impact but also on the interestingness and on-site impact. The evaluation criteria will include: novelty, technical advances and challenges, the overall practical attractiveness and potential on-site impact of the system.</p>
+                <p>A demonstration submission shall consist of a paper (of up to 8 pages including references) and a mandatory additional appendix (1 page in PDF format) that shall explain and/or illustrate how the demonstration will be conducted on-site. This additional 1-page appendix will not be published in the conference proceedings but is important in the review process and for the organisation of the demonstration session. Demonstration papers will be peer-reviewed in a single-blind review process.</p>
+                <p>The conference will provide a table, power outlet, a screen, wireless (shared) internet and a poster board. If authors have special needs (e.g., extra space, specific furniture etc.), please include all such information in the 1-page appendix and we will try to accommodate as best we can.</p>
+                <p>Accepted demonstration papers will be presented in a dedicated session during the conference. The authors of accepted demonstration papers are expected to register for the conference and present their work in person.
+                    If the presenting author of a Demonstration paper is also the presenting and registered author of an accepted SISAP research paper, then one registration will cover both presentations and no additional registration fee will be required for the Demonstration paper.</p>
+
+                <h2>Submission Guidelines</h2>
+                Authors should submit two separate files– one for the paper (uploaded to the ‘Paper’ field)  
+                and one for the appendix (uploaded to the ‘Additional Information’ field)- in PDF through the EasyChair conference management system: EasyChair (link TBD).
+                When submitting, please select the <i>'SISAP2027 Demonstrations'</i> track.
+            </main>
+            <nav id="sidebar"></nav> <!-- Placeholder for sidebar -->
+            <aside id="aside-container"></aside> <!-- Placeholder for aside (news) -->
+            <footer id="footer-container"></footer> <!-- Placeholder for footer -->
+        </div>
+        <script>
+            // Load the common html fragments
+            function loadHTML(id, url) {
+                fetch(url)
+                        .then(response => response.text())
+                        .then(data => {
+                            document.getElementById(id).innerHTML = data;
+                        })
+                        .catch(error => console.error('Error loading the HTML file: ', error));
+            }
+
+            window.onload = function () {
+                loadHTML("footer-container", "/2027/includes/footer.html");
+                loadHTML("aside-container", "/2027/includes/aside.html");
+                loadHTML("sidebar", "/2027/includes/nav.html");
+            }
+        </script>
+    </body>
+
+</html>

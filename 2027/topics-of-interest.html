@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv='cache-control' content='no-cache'>
+        <meta http-equiv='expires' content='0'>
+        <meta http-equiv='pragma' content='no-cache'>
+        <title>SISAP 2027 - Topics of Interest</title>
+        <link rel="icon" href="/2027/favicon.ico">
+        <link rel="stylesheet" href="/2027/css/main.css">
+        <link rel="canonical" href="https://www.sisap.org/2027/topics-of-interest.html">
+    </head>
+
+    <body>
+        <div id="page">
+            <header>
+                <img style="width:100%" src="/2027/images/Odense.jpg" alt="Odense" id="topbg" />
+                <a href="/" id="headerlogo">
+                    <img src="/2027/images/sisap.png" alt="SISAP" /><br>
+                    <big>SISAP 2027</big><br>October 2027<br>Odense, Denmark
+                </a>
+            </header>
+
+            <main id="main">
+                <h1>Topics of Interest</h1>
+                <p>The SISAP conference solicits original research contributions on similarity search and its applications. Topics of interest include, but are not limited to:</p>
+
+                <ul>
+                    <li><em>Similarity Models and Theory</em>
+                        <ul>
+                            <li>Models of similarity and dissimilarity in metric and non-metric spaces</li>
+                            <li>Intrinsic dimensionality, concentration phenomena, hubness, and discriminability</li>
+                            <li>Manifolds, embeddings, and geometric properties of similarity spaces</li>
+                            <li>Theoretical foundations and limits of similarity search and indexing</li>
+                        </ul>
+                    </li>
+                    <li><em>Learning and Representations</em>
+                        <ul>
+                            <li>Feature extraction and representation learning for similarity search</li>
+                            <li>Metric learning and learned similarity measures</li>
+                            <li>Embeddings from self-supervised and foundation models</li>
+                            <li>Multimodal and cross-modal similarity representations</li>
+                        </ul>
+                    </li>
+                    <li><em>Similarity Queries and Processing</em>
+                        <ul>
+                            <li>Similarity queries and operators (k-NN, range, reverse NN, top-k, diversity queries)</li>
+                            <li>Exact, approximate, and probabilistic similarity search</li>
+                            <li>Similarity joins, ranking, filtering, and aggregation</li>
+                            <li>Query semantics and languages for similarity-based data</li>
+                            <li>Cross-modal similarity search</li>
+                        </ul>
+                    </li>
+                    <li><em>Indexing and Scalable Systems</em>
+                        <ul>
+                            <li>Indexing and access methods for similarity search</li>
+                            <li>Graph-based, tree-based, hashing, quantization, and hybrid approaches</li>
+                            <li>Learned and adaptive index structures</li>
+                            <li>Parallel, distributed, and GPU-accelerated similarity processing</li>
+                            <li>Dynamic, streaming, and update-aware similarity systems</li>
+                        </ul>
+                    </li>
+                    <li><em>Similarity-Aware Data Management</em>
+                        <ul>
+                            <li>Similarity search in database and data management systems</li>
+                            <li>Vector databases and similarity-native storage engines</li>
+                            <li>Query optimization and execution for similarity workloads</li>
+                            <li>Integration of similarity search with relational, graph, and hybrid systems</li>
+                            <li>Cloud-native and large-scale similarity services</li>
+                        </ul>
+                    </li>
+                    <li><em>Evaluation and Benchmarks</em>
+                        <ul>
+                            <li>Evaluation methodologies and cost models for similarity processing</li>
+                            <li>Benchmark datasets, workloads, and experimental frameworks</li>
+                            <li>Accuracy–efficiency trade-offs and reproducibility</li>
+                        </ul>
+                    </li>
+                    <li><em>Applications</em>
+                        <ul>
+                            <li>Similarity search in multimedia, scientific, industrial, and emerging data domains</li>
+                            <li>Similarity search in healthcare, sports, robotics, security, and other fields</li>
+                            <li>Dense retrieval and semantic search</li>
+                            <li>Recommendation systems and personalization</li>
+                            <li>Search and question-answering within content collections</li>
+                        </ul>
+                    </li>
+                </ul>
+            </main>
+            <nav id="sidebar"></nav> <!-- Placeholder for sidebar -->
+            <aside id="aside-container"></aside> <!-- Placeholder for aside (news) -->
+            <footer id="footer-container"></footer> <!-- Placeholder for footer -->
+        </div>
+        <script>
+            // Load the common html fragments
+            function loadHTML(id, url) {
+                fetch(url)
+                        .then(response => response.text())
+                        .then(data => {
+                            document.getElementById(id).innerHTML = data;
+                        })
+                        .catch(error => console.error('Error loading the HTML file: ', error));
+            }
+
+            window.onload = function () {
+                loadHTML("footer-container", "/2027/includes/footer.html");
+                loadHTML("aside-container", "/2027/includes/aside.html");
+                loadHTML("sidebar", "/2027/includes/nav.html");
+            }
+        </script>
+    </body>
+
+</html>
